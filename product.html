@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abokichi Home</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top_bar">
+    <div class="top_bar_left"><select>
+            <option>INR</option>
+            <option>EUR</option>
+            <option>GBP</option>
+        </select>
+        <a href="#" style="color: white; text-decoration: none; height: 20px"><img src="https://uxwing.com/wp-content/themes/uxwing/download/location-travel-map/location-pointer-white-icon.png" alt="location" style="width:11px; height: 11px; object-fit:contain;" >Stores</a>
+    </div>
+    <div class="top_bar_right"><a href="#" style="color: white; text-decoration: none">Login/ Register</a></div>
+  </div>
+
+  <header class="main_header">
+    <a href="index.html" class="logo-container">
+        <img src="https://png.pngtree.com/png-vector/20190830/ourmid/pngtree-wheel-logo-designs-inspiration-isolated-on-white-background-png-image_1716462.jpg" alt="Company Logo" class="logo-img">
+        <span class="logo-text">ABOKiCHi</span>
+    </a>
+
+    <nav class="main-nav">
+      <a href="product.html">Shop <span>⌵</span></a>
+      <a href="#">Our story</a>
+      <a href="#">Recipes</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <div class="header-right">
+      <a href="#"><img src="https://images.icon-icons.com/1856/PNG/512/search_117564.png" alt="Search" style="width: 25px; height: 25px; margin-top: 4px"></a>
+      <a href="#"><img src="https://img.icons8.com/win10/1200/like.jpg" alt="Like" style="width: 30px; height: 30px"></a>
+      <a href="#"><img src="https://static.vecteezy.com/system/resources/thumbnails/010/926/876/small_2x/shopping-bag-line-style-icon-diwali-vector.jpg" alt="Shopping Bag" style="width: 30px; height: 30px"></a>
+    </div>
+  </header>
+  
+  <main>
+    <section class="products-hero" aria-label="Products banner">
+      <div class="main-sauce"><img src="https://hips.hearstapps.com/hmg-prod/images/002-delish-hot-fudge-sundae-0003-cherry-6851d1811f854.jpg" alt="Main Sauce"></div>
+      <div class="soup"><img src="https://www.tasteofhome.com/wp-content/uploads/2025/07/30-Summer-Desserts-That-Are-No-Bake-and-Oh-So-Easy_TOHcom23_27515_P2_MD_03_22_6b.jpg" alt="Soup"></div>
+      <div class="jam"><img src="https://foodal.com/wp-content/uploads/2023/10/A-Quick-Guide-to-11-Styles-of-Fruit-Spread-Feature.jpg" alt="jam"></div>
+      <div class="spice"><img src="https://www.throughthefibrofog.com/wp-content/uploads/2024/09/pesto-without-pine-nuts-7-360x480.jpg" alt="Spice"></div>
+      <h1>PRODUCTS</h1>
+    </section>
+
+    <section class="collection">
+      <div class="collection-heading">
+        <h2>Products <span class="product-count">(18)</span></h2>
+      </div>
+
+      <div class="collection-toolbar">
+        <div class="toolbar-left">
+          <button class="filter-toggle" type="button" aria-expanded="false">
+            <span class="filter-icon"></span>
+            Filter
+          </button>
+          <span class="toolbar-divider"></span>
+          <button class="view-btn grid-view is-active" aria-label="Grid view" type="button"></button>
+          <button class="view-btn list-view" aria-label="List view" type="button"></button>
+        </div>
+
+        <label class="sort-control">
+          <strong>Sort By:</strong>
+          <select name="sort">
+            <option>Alphabetically, A-Z</option>
+            <option>Alphabetically, Z-A</option>
+            <option>Price, low to high</option>
+            <option>Price, high to low</option>
+          </select>
+        </label>
+      </div>
+
+      <aside class="filter-panel" hidden>
+        <div class="filter-group">
+          <h3>Categories</h3>
+          <label><input type="checkbox" value="okazu" /> Sauces & Honey</label>
+          <label><input type="checkbox" value="miso" /> Noodles & Soup</label>
+          <label><input type="checkbox" value="matcha" /> Tea Items</label>
+          <label><input type="checkbox" value="coffee" /> Coffee</label>
+        </div>
+
+        <div class="filter-group">
+          <h3>Type</h3>
+          <label><input type="checkbox" value="single" /> Single Pack</label>
+          <label><input type="checkbox" value="multi" /> Multi Set</label>
+        </div>
+
+        <div class="filter-group">
+          <h3>Rating</h3>
+          <label><input type="checkbox" value="5" /> 5 Stars</label>
+          <label><input type="checkbox" value="4" /> 4 Stars &amp; Up</label>
+        </div>
+      </aside>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?auto=format&fit=crop&w=500&q=80" alt="Set of condiment jars" />
+            <div class="quick-actions">
+              <button class="action-bag" data-action="cart">&#128717;</button>
+              <button class="action-heart" data-action="wishlist">&#9825;</button>
+              <button class="action-eye" data-action="view">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Fresh Honey</h3>
+            <p><strong>&#8377;850</strong> <del>&#8377;1000</del></p>
+            <div class="rating"><span><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><small>32 Reviews</small></div>
+          </div>
+        </article>
+
+        <article class="product-card highlighted">
+          <div class="product-image">
+            <span class="sale-badge">Best<br />Seller</span>
+            <img src="https://feelgoodfoodie.net/wp-content/uploads/2022/07/How-to-Make-Jam-08.jpg" alt="Jar of fruit jam" />
+            <div class="quick-actions">
+              <button class="action-bag" data-action="cart" >&#128717;</button>
+              <button class="action-heart" data-action="wishlist">&#9825;</button>
+              <button class="action-eye" data-action="view">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Chinese Sauce Combo (230ml)</h3>
+            <p><strong>&#8377;999</strong></p>
+            <div class="rating"><span><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></span><small>18 Reviews</small></div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=500&q=80" alt="Soup packets" />
+            <div class="quick-actions">
+              <button class="action-bag" data-action="cart" >&#128717;</button>
+              <button class="action-heart" data-action="wishlist">&#9825;</button>
+              <button class="action-eye" data-action="view">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Instant Soup Noodles</h3>
+            <p><strong>&#8377;20</strong> <del>&#8377;35</del></p>
+            <div class="rating"><span><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><small>12 Reviews</small></div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1582793988951-9aed5509eb97?auto=format&fit=crop&w=500&q=80" alt="Herbal tea tin" />
+            <div class="quick-actions">
+              <button class="action-bag" data-action="cart">&#128717;</button>
+              <button class="action-heart" data-action="wishlist">&#9825;</button>
+              <button class="action-eye" data-action="view">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Herbal Tea</h3>
+            <p><strong>&#8377;34</strong></p>
+            <div class="rating"><span><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><small>24 Reviews</small></div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1582793988951-9aed5509eb97?auto=format&fit=crop&w=500&q=80" alt="Herbal tea tin" />
+            <div class="quick-actions">
+              <button class="action-bag" data-action="cart">&#128717;</button>
+              <button class="action-heart" data-action="wishlist">&#9825;</button>
+              <button class="action-eye" data-action="view">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Herbal Tea</h3>
+            <p><strong>&#8377;34</strong></p>
+            <div class="rating"><span><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><small>24 Reviews</small></div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1582793988951-9aed5509eb97?auto=format&fit=crop&w=500&q=80" alt="Herbal tea tin" />
+            <div class="quick-actions">
+              <button class="action-bag" data-action="cart">&#128717;</button>
+              <button class="action-heart" data-action="wishlist">&#9825;</button>
+              <button class="action-eye" data-action="view">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Herbal Tea</h3>
+            <p><strong>&#8377;34</strong></p>
+            <div class="rating"><span><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><small>24 Reviews</small></div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1582793988951-9aed5509eb97?auto=format&fit=crop&w=500&q=80" alt="Herbal tea tin" />
+            <div class="quick-actions">
+              <button class="action-bag" data-action="cart">&#128717;</button>
+              <button class="action-heart" data-action="wishlist">&#9825;</button>
+              <button class="action-eye" data-action="view">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Herbal Tea</h3>
+            <p><strong>&#8377;34</strong></p>
+            <div class="rating"><span><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><small>24 Reviews</small></div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1582793988951-9aed5509eb97?auto=format&fit=crop&w=500&q=80" alt="Herbal tea tin" />
+            <div class="quick-actions">
+              <button class="action-bag" data-action="cart">&#128717;</button>
+              <button class="action-heart" data-action="wishlist">&#9825;</button>
+              <button class="action-eye" data-action="view">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Herbal Tea</h3>
+            <p><strong>&#8377;34</strong></p>
+            <div class="rating"><span><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><small>24 Reviews</small></div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1582793988951-9aed5509eb97?auto=format&fit=crop&w=500&q=80" alt="Herbal tea tin" />
+            <div class="quick-actions">
+              <button class="action-bag" data-action="cart">&#128717;</button>
+              <button class="action-heart" data-action="wishlist">&#9825;</button>
+              <button class="action-eye" data-action="view">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Herbal Tea</h3>
+            <p><strong>&#8377;34</strong></p>
+            <div class="rating"><span><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><small>24 Reviews</small></div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1582793988951-9aed5509eb97?auto=format&fit=crop&w=500&q=80" alt="Herbal tea tin" />
+            <div class="quick-actions">
+              <button class="action-bag" data-action="cart">&#128717;</button>
+              <button class="action-heart" data-action="wishlist">&#9825;</button>
+              <button class="action-eye" data-action="view">&#128065;</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>Herbal Tea</h3>
+            <p><strong>&#8377;34</strong></p>
+            <div class="rating"><span><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><small>24 Reviews</small></div>
+          </div>
+        </article>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <section class="footer-main">
+      <div>
+        <h2>LINKS</h2>
+        <a href="#">About us</a>
+        <a href="#">Contact us</a>
+        <a href="#">Customer Service</a>
+        <a href="#">FAQs</a>
+        <a href="#">Sitemap</a>
+      </div>
+      <div>
+        <h2>INFORMATION</h2>
+        <a href="#">Terms of Service</a>
+        <a href="#">Refund policy</a>
+        <a href="#">Press</a>
+      </div>
+      <div class="payment-icons" aria-label="Payment methods">
+        <img src="visa.png" alt="Visa">
+        <img src="card.png" alt="Mastercard">
+        <img src="apple-pay.png" alt="Apple Pay">
+        <img src="american-express.png" alt="American Express">
+      </div>
+    </section>
+
+    <section class="footer-bottom">
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><img src="facebook.png" ></a>
+        <a href="#" aria-label="Twitter"><img src="twitter.png" ></a>
+        <a href="#" aria-label="Instagram"><img src="instagram.png" ></a>
+        <a href="#" aria-label="YouTube"><img src="youtube.png" ></a>
+      </div>
+      <p>&copy; 2021 Abokichi.</p>
+    </section>
+  </footer>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+
